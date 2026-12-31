@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chordata · Piano ear training</title>
+    <link rel="stylesheet" href="style.css?v=keys3" />
+    <script defer src="game.js?v=keys3"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <strong><i></i>Chordata</strong>
+        <select id="instrument" aria-label="Instrument sound">
+          <option value="piano">Grand piano</option>
+          <option value="electric">Electric piano</option>
+          <option value="organ">Organ</option>
+          <option value="marimba">Marimba</option>
+        </select>
+        <button id="progress" aria-label="Progress">
+          <span data-icon="chart"></span><span>Progress</span>
+        </button>
+        <button id="settings" aria-label="Practice settings">
+          <span data-icon="settings"></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <nav aria-label="Practice mode">
+        <button><span data-icon="layers"></span>Inversions</button>
+        <button><span data-icon="notes"></span>Chords</button>
+        <button><span data-icon="route"></span>Progressions</button>
+        <button><span data-icon="pitch"></span>Absolute Pitch</button>
+      </nav>
+      <section id="stage">
+        <div class="status">
+          <span id="round"></span>
+          <div id="meter"></div>
+          <span id="streak"></span>
+        </div>
+        <h1 id="title" aria-live="polite"></h1>
+        <div id="detail"></div>
+        <div class="sound">
+          <canvas aria-hidden="true"></canvas>
+          <button id="play" aria-label="Play chord"></button>
+        </div>
+        <div id="caption" aria-live="polite"></div>
+      </section>
+      <div id="answers"></div>
+      <div id="actions"></div>
+      <section class="instrument">
+        <div class="row">
+          <b id="label">Piano</b><button id="clear">Clear highlights</button
+          ><button id="hint"></button>
+        </div>
+        <div id="keys"></div>
+      </section>
+    </main>
+    <dialog>
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <div id="panel"></div>
+    </dialog>
+  </body>
+</html>
